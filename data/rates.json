@@ -1,0 +1,354 @@
+[
+  {
+    "service_name": "Logo Design",
+    "beginner_rate": "150-300",
+    "intermediate_rate": "300-650",
+    "expert_rate": "650-1200",
+    "average_duration": "1-2 weeks",
+    "deliverables": [
+      "3 logo concepts",
+      "Brand usage guide",
+      "High-resolution PNG and vector files"
+    ],
+    "expectations": [
+      "Clear communication on brand direction",
+      "Timely feedback during concept revisions",
+      "Defined deliverables and file formats"
+    ],
+    "red_flags": [
+      "Asking for unlimited revisions without defined scope",
+      "Very low budget for a complete brand identity",
+      "No sample brands or inspiration provided"
+    ]
+  },
+  {
+    "service_name": "Social Media Management",
+    "beginner_rate": "300-600",
+    "intermediate_rate": "600-1200",
+    "expert_rate": "1200-2500",
+    "average_duration": "1 month",
+    "deliverables": [
+      "Weekly post calendar",
+      "Content captions and hashtags",
+      "Engagement reporting"
+    ],
+    "expectations": [
+      "Consistent posting rhythm",
+      "Brand-appropriate voice and tone",
+      "Prompt response to client reviews"
+    ],
+    "red_flags": [
+      "Unrealistic follower growth promises",
+      "Lack of clear marketing goals",
+      "Demanding 24/7 monitoring without budget"
+    ]
+  },
+  {
+    "service_name": "Content Writing",
+    "beginner_rate": "80-180",
+    "intermediate_rate": "180-400",
+    "expert_rate": "400-900",
+    "average_duration": "3-7 days",
+    "deliverables": [
+      "SEO-friendly article or landing copy",
+      "Research notes and sources",
+      "Revisions based on feedback"
+    ],
+    "expectations": [
+      "Clear assignment brief",
+      "Target audience details",
+      "Defined voice and tone"
+    ],
+    "red_flags": [
+      "Expecting published results without review",
+      "Ambiguous topic guidelines",
+      "Low-budget long-form writing requests"
+    ]
+  },
+  {
+    "service_name": "Video Editing",
+    "beginner_rate": "250-500",
+    "intermediate_rate": "500-1100",
+    "expert_rate": "1100-2000",
+    "average_duration": "1-3 weeks",
+    "deliverables": [
+      "Edited video file in requested format",
+      "Color correction and audio mix",
+      "Thumbnail and short social clips"
+    ],
+    "expectations": [
+      "Clear footage and editing notes",
+      "Review rounds defined",
+      "Delivery timeline agreed in advance"
+    ],
+    "red_flags": [
+      "Last-minute edits with tight deadlines",
+      "No footage or clear story outline",
+      "Unlimited revisions without clear scope"
+    ]
+  },
+  {
+    "service_name": "WordPress Website",
+    "beginner_rate": "700-1400",
+    "intermediate_rate": "1400-2800",
+    "expert_rate": "2800-6000",
+    "average_duration": "2-4 weeks",
+    "deliverables": [
+      "Custom WordPress site",
+      "Responsive page templates",
+      "Content setup and basic SEO"
+    ],
+    "expectations": [
+      "Full site brief and content plan",
+      "Hosting and domain details",
+      "Scope for revisions and launch support"
+    ],
+    "red_flags": [
+      "Undefined site goals and page list",
+      "Cheap budget for custom development",
+      "Client expects ongoing support without contract"
+    ]
+  },
+  {
+    "service_name": "Mobile App Development",
+    "beginner_rate": "2000-4500",
+    "intermediate_rate": "4500-9000",
+    "expert_rate": "9000-18000",
+    "average_duration": "2-4 months",
+    "deliverables": [
+      "Prototype or MVP mobile app",
+      "App store-ready build",
+      "Project documentation"
+    ],
+    "expectations": [
+      "Detailed feature requirements",
+      "Clear device and platform targets",
+      "Defined testing and launch plan"
+    ],
+    "red_flags": [
+      "Scope creep without timeline or budget",
+      "No design or product requirements",
+      "Expecting full product for entry-level pricing"
+    ]
+  },
+  {
+    "service_name": "Data Entry",
+    "beginner_rate": "15-35",
+    "intermediate_rate": "35-70",
+    "expert_rate": "70-120",
+    "average_duration": "1-5 days",
+    "deliverables": [
+      "Cleaned spreadsheet or database",
+      "Data validation report",
+      "Template or import-ready file"
+    ],
+    "expectations": [
+      "Accurate data handling",
+      "Clear data source instructions",
+      "Reasonable deadlines"
+    ],
+    "red_flags": [
+      "Urgent tasks without deadlines",
+      "Poorly organized source files",
+      "Expecting free work for sample entry"
+    ]
+  },
+  {
+    "service_name": "Virtual Assistant",
+    "beginner_rate": "25-50",
+    "intermediate_rate": "50-90",
+    "expert_rate": "90-160",
+    "average_duration": "1 month",
+    "deliverables": [
+      "Calendar and task management",
+      "Email triage support",
+      "Weekly progress summary"
+    ],
+    "expectations": [
+      "Clear daily priorities",
+      "Defined communication channels",
+      "Mutual availability for check-ins"
+    ],
+    "red_flags": [
+      "Demanding 24/7 availability without compensation",
+      "Unclear task scope",
+      "Micromanagement without trust"
+    ]
+  },
+  {
+    "service_name": "SEO",
+    "beginner_rate": "300-700",
+    "intermediate_rate": "700-1400",
+    "expert_rate": "1400-3000",
+    "average_duration": "1-3 months",
+    "deliverables": [
+      "SEO audit report",
+      "Keyword strategy",
+      "On-page optimization plan"
+    ],
+    "expectations": [
+      "Clear business goals",
+      "Access to analytics and content",
+      "Realistic ranking expectations"
+    ],
+    "red_flags": [
+      "Guaranteed #1 rankings",
+      "Expecting immediate results",
+      "No budget for technical recommendations"
+    ]
+  },
+  {
+    "service_name": "Graphic Design",
+    "beginner_rate": "180-400",
+    "intermediate_rate": "400-900",
+    "expert_rate": "900-1800",
+    "average_duration": "1-2 weeks",
+    "deliverables": [
+      "Design concepts and source files",
+      "Final assets for digital use",
+      "Brand color and typography guide"
+    ],
+    "expectations": [
+      "A clear creative brief",
+      "Defined brand guidelines",
+      "Reasonable revision expectations"
+    ],
+    "red_flags": [
+      "Cheap flat-fee demands for custom design",
+      "No direction or examples shared",
+      "Multiple redesign cycles without extra budget"
+    ]
+  },
+  {
+    "service_name": "Presentation Design",
+    "beginner_rate": "200-450",
+    "intermediate_rate": "450-900",
+    "expert_rate": "900-1700",
+    "average_duration": "3-7 days",
+    "deliverables": [
+      "Polished slide deck",
+      "Visual assets and icons",
+      "Speaker notes or talking points"
+    ],
+    "expectations": [
+      "Concise messaging and structure",
+      "Access to source materials",
+      "Clear audience details"
+    ],
+    "red_flags": [
+      "Last-minute slide requests",
+      "Multiple scope changes without budget",
+      "Expecting custom animation for low cost"
+    ]
+  },
+  {
+    "service_name": "Translation",
+    "beginner_rate": "15-28",
+    "intermediate_rate": "28-55",
+    "expert_rate": "55-85",
+    "average_duration": "2-5 days",
+    "deliverables": [
+      "Translated text file",
+      "Proofread final copy",
+      "Style and terminology notes"
+    ],
+    "expectations": [
+      "Source language clarity",
+      "Target audience instructions",
+      "Reasonable deadlines"
+    ],
+    "red_flags": [
+      "Urgent translation with complex terminology",
+      "Expecting free samples for large projects",
+      "No context or reference materials"
+    ]
+  },
+  {
+    "service_name": "Voice Over",
+    "beginner_rate": "120-250",
+    "intermediate_rate": "250-550",
+    "expert_rate": "550-1100",
+    "average_duration": "2-4 days",
+    "deliverables": [
+      "High-quality voice recording",
+      "Clean audio file exports",
+      "Short revisions if needed"
+    ],
+    "expectations": [
+      "Clear script and direction",
+      "Reference tone examples",
+      "Defined file format needs"
+    ],
+    "red_flags": [
+      "Poor audio quality expectations",
+      "Lack of recording direction",
+      "Requests for multiple languages without budget"
+    ]
+  },
+  {
+    "service_name": "Resume Writing",
+    "beginner_rate": "120-250",
+    "intermediate_rate": "250-500",
+    "expert_rate": "500-900",
+    "average_duration": "3-7 days",
+    "deliverables": [
+      "Resume tailored to the role",
+      "Cover letter draft",
+      "ATS-friendly formatting"
+    ],
+    "expectations": [
+      "Clear career goals",
+      "Current resume or experience summary",
+      "Target job descriptions"
+    ],
+    "red_flags": [
+      "Multiple rewrites without a clear target",
+      "Expecting senior-level output for entry-level pay",
+      "No details about achievements or skills"
+    ]
+  },
+  {
+    "service_name": "Podcast Editing",
+    "beginner_rate": "200-400",
+    "intermediate_rate": "400-850",
+    "expert_rate": "850-1600",
+    "average_duration": "1-2 weeks",
+    "deliverables": [
+      "Edited episode audio",
+      "Noise reduction and leveling",
+      "Intro/outro cleanup"
+    ],
+    "expectations": [
+      "Clear episode structure",
+      "Source audio files in good quality",
+      "Defined editing style"
+    ],
+    "red_flags": [
+      "Poor audio quality without budget for cleanup",
+      "Undefined delivery timeline",
+      "Unlimited edits for a fixed rate"
+    ]
+  },
+  {
+    "service_name": "Email Marketing",
+    "beginner_rate": "250-500",
+    "intermediate_rate": "500-1000",
+    "expert_rate": "1000-2200",
+    "average_duration": "1-3 weeks",
+    "deliverables": [
+      "Campaign email copy",
+      "Subject line optimization",
+      "Performance recommendations"
+    ],
+    "expectations": [
+      "Defined target audience",
+      "Email platform access details",
+      "Clear conversion goals"
+    ],
+    "red_flags": [
+      "Expecting high conversion without market research",
+      "Undefined list or segmentation details",
+      "Low budget for campaign strategy"
+    ]
+  }
+]
